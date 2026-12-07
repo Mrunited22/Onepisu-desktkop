@@ -510,7 +510,7 @@ public class MainForm : Form
 
     private void OpenNetworkDialog()
     {
-        using var dlg = new NetworkDialog(NetVault.Load(), _ => { _ = RefreshIpAsync(); }, () => { _ = RefreshIpAsync(); });
+        using var dlg = new NetworkDialog(NetVault.Load(), cfg => { _ = RefreshIpAsync(); }, () => { _ = RefreshIpAsync(); });
         dlg.ShowDialog(this);
     }
 
